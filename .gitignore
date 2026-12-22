@@ -1,0 +1,15 @@
+# Compiled executables
+/apc
+/apc.exe
+*.exe
+
+# Object and library files
+*.o
+*.obj
+*.a
+*.so
+*.dll
+
+# Debug/build output
+*.out
+*.stackdump
