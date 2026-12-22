@@ -13,3 +13,7 @@
 # Debug/build output
 *.out
 *.stackdump
+/build/
+
+# Local editor configuration
+.vscode/
